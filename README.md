@@ -55,17 +55,21 @@ SereneSpace provides:
 
 ## 📂 Project Structure
 
-```text
-SereneSpace/
-├── public/
+```text## 📁 Project Structure
+serenespaceofficial/
 ├── src/
-│   ├── components/
-│   ├── pages/
-│   ├── assets/
-│   ├── hooks/
-│   └── utils/
+│   ├── lib/
+│   ├── services/
+│   ├── App.tsx
+│   ├── firebase.ts
+│   ├── index.css
+│   ├── main.tsx
+│   └── types.ts
+│
+├── public/
 ├── package.json
-└── README.md
+├── README.md
+└── other configuration files
 ```
 
 ## ⚙️ Installation
