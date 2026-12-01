@@ -1,5 +1,5 @@
 <div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://serenespace-ashen.vercel.app/" />
+<img width="1200" height="475" alt="GHBanner" src="src/serenespace.png" />
 </div>
 
 # 🌿 SereneSpace
